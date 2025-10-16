@@ -118,7 +118,7 @@ Discord_BugReport/
 ## 🖼️ Screenshots
 
 ### Bug Report Embed
-![Bug Report Embed](https://cdn.discordapp.com/attachments/1211658551488020520/1414641208004710474/image.png?ex=68c04eca&is=68befd4a&hm=06648b60aba0bb1070b777aa30d69cfa940767637487d193e1bce4ab93c67330&)
+![Bug Report Embed](https://cdn.discordapp.com/attachments/1211658551488020520/1414641208004710474/image.png?ex=68f1bf0a&is=68f06d8a&hm=9b564a6f762a2f5c5605fbe3bb126746c09b5b9757b74b04883e59d49b41ac5e&)
 
 ### Report History Embed
-![Report History Embed](https://cdn.discordapp.com/attachments/1211658551488020520/1414642045242310849/image.png?ex=68c04f92&is=68befe12&hm=e623977008964f2976dcdb480c075fe329bb63a1ecd2648dd2e1290ec24486c3&)
+![Report History Embed](https://cdn.discordapp.com/attachments/1211658551488020520/1414642045242310849/image.png?ex=68f1bfd2&is=68f06e52&hm=d89c75c256469f751e52e1052a02053194a5c01041be307475d001915a238e4b&)
